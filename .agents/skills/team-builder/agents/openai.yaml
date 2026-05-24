@@ -1,0 +1,4 @@
+interface:
+  display_name: "Team Builder"
+  short_description: "対戦用の6体構築を対話で作成"
+  default_prompt: "Use $team-builder to build a competitive team around my chosen Pokemon."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Calc"
+  short_description: "ポケモンのダメージを計算"
+  default_prompt: "Use $calc to calculate how much damage this move deals."

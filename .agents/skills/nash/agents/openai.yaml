@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nash"
+  short_description: "選出分布とメタ乖離を最適化"
+  default_prompt: "Use $nash to find optimal selections for this matchup."

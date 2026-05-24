@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self Update"
+  short_description: "pkdxを安全に最新版へ更新"
+  default_prompt: "Use $self-update to update pkdx while protecting my saved data."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blog"
+  short_description: "構築記事とサイト設定を管理"
+  default_prompt: "Use $blog to manage my pkdx team articles and site settings."

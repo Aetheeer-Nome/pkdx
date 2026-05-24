@@ -1,0 +1,4 @@
+interface:
+  display_name: "Battle"
+  short_description: "対戦中の高速ダメ計とメモ処理"
+  default_prompt: "Use $battle to help me respond quickly during a Pokemon battle."

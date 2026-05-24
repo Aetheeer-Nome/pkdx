@@ -1,0 +1,4 @@
+interface:
+  display_name: "Breed"
+  short_description: "育成案とLv50実数値を計算"
+  default_prompt: "Use $breed to design a Pokemon build and calculate its level 50 stats."
